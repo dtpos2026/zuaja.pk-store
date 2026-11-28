@@ -38,9 +38,9 @@ REELS = {  # name: (segments [(src, beats, hook, caption)], end-card price line)
         (C("C078.mov", 4.2, 0.9), 3, None, "Satin gift box. Crystal bottle."),
         (P("signature-box-a"), 2, None, "Smells expensive. Lasts all day."),
         (C("perfume-unboxing-C080.mov", 4.0, 0.8), 4, None, "Perfect gift for Eid, weddings, birthdays"),
-        (P("signature-box-wide"), 2, None, "Only Rs 2,200"),
+        (P("signature-box-wide"), 2, None, "Only Rs 4,500"),
         (P("signature-opening"), 4, None, "Order now at zuaja.store"),
-    ], ("Signature Perfume · 50 ml", "Rs 2,200")),
+    ], ("Signature Perfume · 50 ml", "Rs 4,500")),
     "oily-dry-scalp": ([
         (P("amla-hand"), 3, "Stop scrolling if you have an oily scalp", None),
         (P("hair-trio-a"), 2, None, "Amla Reetha = deep clean"),
