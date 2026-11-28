@@ -64,7 +64,7 @@ def main():
     for name, use in [("haldi-badam-vo-cut_9x16.mp4", "Reels / Stories / TikTok / Status. Captions + end card included"),
                       ("haldi-badam-vo-cut_4x5.mp4", "Facebook / Instagram feed post"),
                       ("haldi-badam-vo-cut_9x16_clean.mp4", "Same video without captions (add your own text)"),
-                      ("owner-original-nocap.mp4", "Original vlog-style reel, as recorded")]:
+                      ("owner-original-nocap_loud.mp4", "Original vlog-style reel (voice level fixed)")]:
         d.add_paragraph(f"{name}: {use}", style="List Bullet")
     d.add_heading("Captions (copy and paste; any one per post)", 1)
     for title, is_rtl, body in CAPS:
@@ -84,7 +84,7 @@ def main():
     z = ROOT / "Zuaja-Haldi-Client-Pack.zip"
     with zipfile.ZipFile(z, "w", zipfile.ZIP_STORED) as zf:
         zf.write(doc, doc.name)
-        for v in ["haldi-badam-vo-cut_9x16.mp4", "haldi-badam-vo-cut_4x5.mp4", "haldi-badam-vo-cut_9x16_clean.mp4", "owner-original-nocap.mp4"]:
+        for v in ["haldi-badam-vo-cut_9x16.mp4", "haldi-badam-vo-cut_4x5.mp4", "haldi-badam-vo-cut_9x16_clean.mp4", "owner-original-nocap_loud.mp4"]:
             zf.write(VID / v, v)
     print(doc, z, z.stat().st_size // 1_000_000, "MB")
 
