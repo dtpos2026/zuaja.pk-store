@@ -64,3 +64,12 @@
   - Days 1–4: change nothing.
   - Day 5: pause ads with spend but no add-to-cart.
   - If there is no Purchase after ~Rs 6,000, switch optimisation to Add to Cart.
+
+# LIVE: Partnership Ad (owner's personal IG collab reel)
+- **Campaign:** `ZUAJA | Sales | Partnership Ad | Haldi Collab Reel | Dec` (120250384210080407), in Zuaja Pk Ads.
+- **Delivery:** Rs 700/day, 30 days, website **Purchase** (pixel).
+- **Location:** Punjab + Karachi, Islamabad, Peshawar, Hyderabad, Quetta.
+- **Audience:** age 20–50 (Advantage+).
+- **Button:** Shop Now → Haldi product page (utm_content=haldi_partnership).
+- **Verification:** the Partnership Ad is verified. It shows the owner's account with Zuaja as brand partner.
+- **Total daily spend, both Sales campaigns:** Rs 2,700.
