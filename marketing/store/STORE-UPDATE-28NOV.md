@@ -31,3 +31,36 @@
 - Google Search Console: verify zuaja.store and submit /sitemap.xml.
 - Google Merchant Center: free Shopping listings.
 - Reviews app later, once orders start.
+
+## Fixes (same day)
+- Removed store videos showing wrong prices: Neem (said Rs 300, real price 330), Lavender (said 300, real 350), Signature (said 2,200, real 4,500).
+- Added the "Washes · from Rs 300" video to Neem and Lavender.
+- Re-rendered the ad videos with correct prices: Signature 4,500, Neem 330, Lavender 350, washes "from 300".
+
+# LIVE: Website Sales campaign (28 Nov 2026)
+- **Ad account:** Zuaja Pk Ads (1664767921723845). Pixel "New Pixal Zuaja" (1476456218006775).
+- **Campaign:** `ZUAJA | Sales | Website Purchase | Hair & Body | Dec`. OUTCOME_SALES, CBO **Rs 2,000/day**, lowest cost.
+- **Ad set:**
+  - **Goal:** website **Purchase** (pixel).
+  - **Location:** all Punjab + Karachi, Islamabad, Peshawar, Hyderabad, Quetta, Abbottabad, Sukkur.
+  - **Audience:** age 20+ (20–50 suggested), Advantage+ audience.
+  - **Placements:** Advantage+ placements.
+- **Perfumes excluded** (owner's request).
+- **9 ads**, all with the **Shop Now** button, linking to zuaja.store with UTMs (utm_campaign=sales_dec):
+
+| # | Ad | Lands on |
+|---|---|---|
+| S1 | Haldi UGC VO video | Haldi product page |
+| S2 | Rosemary hand video | Rosemary product page |
+| S3 | Amla Reetha hand video | Amla Reetha product page |
+| S4 | Hair-routine trio video | /collections/hair-care |
+| S5 | Washes video | /collections/bath-body |
+| S6 | Haldi real photo | Haldi product page |
+| S7 | Hair-trio photo | /collections/hair-care |
+| S8 | Washes photo | /collections/bath-body |
+| S9 | Owner's original reel | Haldi product page |
+
+- **Rules:**
+  - Days 1–4: change nothing.
+  - Day 5: pause ads with spend but no add-to-cart.
+  - If there is no Purchase after ~Rs 6,000, switch optimisation to Add to Cart.
