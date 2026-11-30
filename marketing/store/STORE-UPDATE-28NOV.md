@@ -73,3 +73,13 @@
 - **Button:** Shop Now → Haldi product page (utm_content=haldi_partnership).
 - **Verification:** the Partnership Ad is verified. It shows the owner's account with Zuaja as brand partner.
 - **Total daily spend, both Sales campaigns:** Rs 2,700.
+
+# Update 30 Nov 2026: payment settled, budget trimmed
+- **Payment:** the Zuaja Pk Ads account was UNSETTLED (payment failed), so the ads barely delivered (~Rs 585 in 2 days). The owner has now fixed the card.
+- **Budget:** Sales campaign Rs 2,000 → **Rs 900/day**; Partnership reel ad set Rs 700 → **Rs 300/day**. Total **Rs 1,200/day**, so the remaining ~Rs 8,774 lasts about 7 days.
+- **New ad S10:** Hair Care Duo bundle (Rs 1,099), linking to /products/hair-care-duo-haldi-amla-reetha.
+- **Store:**
+  - New product: "Hair Care Duo" bundle, Rs 1,099 (compare at 1,200), in the Hair Care, Shampoos and Sale collections.
+  - Real video and photo moved to positions 2–3 on the Haldi, Rosemary and Amla pages.
+- **Loud reel:** made a louder Haldi VO reel (-11 LUFS) for reposting.
+- **Status:** both campaigns ACTIVE (verified by read-back). Ads are in review after the edits.
