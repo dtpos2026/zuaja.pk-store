@@ -83,3 +83,7 @@
   - Real video and photo moved to positions 2–3 on the Haldi, Rosemary and Amla pages.
 - **Loud reel:** made a louder Haldi VO reel (-11 LUFS) for reposting.
 - **Status:** both campaigns ACTIVE (verified by read-back). Ads are in review after the edits.
+- **Update 30 Nov (later):**
+  - The owner removed the image ads and the other videos. Live now: P1 partnership reel, S1 Haldi UGC VO, S9 owner reel.
+  - Budget: Sales campaign **Rs 280/day** (Meta minimum ~Rs 278) + Partnership **Rs 300/day** = **Rs 580/day**. The remaining ~Rs 8,000 lasts about 13–14 days.
+  - Targeting: all genders, ages 20–50, Punjab + big cities. Interest suggestions (shampoo / hair care / dandruff) are to be added by the owner in Ads Manager; the tool cannot search interest IDs.
